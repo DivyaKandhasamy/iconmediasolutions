@@ -1,0 +1,43 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-obsidian: #111110;
+  --color-alabaster: #faf8f5;
+  --color-sandstone: #f1ede6;
+  --color-ink: #181715;
+  --color-muted: #5c574f;
+  --color-accent: #c86d3b;
+  --color-accent-dark: #ad572a;
+  --color-line: #dfd8ce;
+  --color-whatsapp: #25d366;
+  --font-heading: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-body: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html.lenis, html.lenis body { height: auto; }
+  .lenis.lenis-smooth { scroll-behavior: auto !important; }
+  body { background: var(--color-alabaster); color: var(--color-ink); font-family: var(--font-body); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3, h4 { font-family: var(--font-heading); letter-spacing: -0.035em; }
+  button { cursor: pointer; }
+  ::selection { background: var(--color-accent); color: #fff; }
+  :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+}
+
+@layer utilities {
+  .section-pad { padding-inline: clamp(20px, 5vw, 80px); padding-block: clamp(72px, 10vw, 140px); }
+  .container-x { max-width: 1320px; margin-inline: auto; }
+}
+
+/* Periodic pulse ring on the WhatsApp button */
+@keyframes wa-pulse {
+  0%, 55% { transform: scale(1); opacity: 0; }
+  60% { opacity: 0.55; }
+  100% { transform: scale(1.9); opacity: 0; }
+}
+.wa-pulse { animation: wa-pulse 4s ease-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}

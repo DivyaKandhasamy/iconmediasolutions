@@ -1,0 +1,14 @@
+{
+  "title": "Icon Media Solutions | Event Management, Mandapams, Branding & Print",
+  "description": "Icon Media Solutions plans weddings, corporate events and product promotions, with mandapams, stage production, branding and print services across India.",
+  "robots": {
+    "index": true
+  },
+  "openGraph": {
+    "image": "https://iconmediasolutions.com/images/hero/hero-3.jpg"
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
