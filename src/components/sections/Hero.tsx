@@ -89,14 +89,14 @@ export function Hero() {
             source={f.source}
             alt={f.alt}
             priority={i === 0}
-            className="absolute inset-0 h-full w-full transform-gpu object-cover will-change-transform"
+            className={`absolute inset-0 z-0 h-full w-full transform-gpu object-cover will-change-transform ${i === 0 ? 'opacity-100' : 'opacity-0'}`}
           />
         ))}
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-obsidian/60 via-obsidian/15 to-transparent" />
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/55" />
+        <div className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-r from-obsidian/60 via-obsidian/15 to-transparent" />
+        <div className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-b from-black/40 via-transparent to-black/55" />
 
         {/* Copy */}
-        <div className="pointer-events-none absolute inset-0 px-5 sm:px-8 lg:px-14">
+        <div className="pointer-events-none absolute inset-0 z-20 px-5 sm:px-8 lg:px-14">
           <div className="relative mx-auto h-full max-w-[1480px]">
             <div data-copy className="absolute left-0 top-1/2 w-full max-w-[980px] -translate-y-1/2 pr-12 md:pr-24 lg:pr-0">
               <Kicker>WHERE MOMENTS TAKE SHAPE</Kicker>
@@ -143,7 +143,7 @@ export function Hero() {
         </div>
 
         {/* Vertical scroll-stage indicator */}
-        <div className="absolute right-5 top-24 z-10 flex items-stretch gap-4 sm:right-8 md:top-1/2 md:-translate-y-1/2 lg:right-14">
+        <div className="absolute right-5 top-24 z-20 flex items-stretch gap-4 sm:right-8 md:top-1/2 md:-translate-y-1/2 lg:right-14">
           <div className="relative hidden w-px bg-white/25 md:block">
             <span data-progress className="absolute inset-0 origin-top scale-y-0 bg-accent" />
           </div>

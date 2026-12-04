@@ -56,8 +56,8 @@ export function Work() {
         <AnimatePresence mode="wait">
           <motion.div
             key={filter}
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
+            initial={{ y: 16 }}
+            animate={{ y: 0 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
             className="mt-8 columns-1 gap-4 sm:columns-2 lg:columns-3 lg:gap-5"
@@ -65,7 +65,7 @@ export function Work() {
             {items.map((g, i) => (
               <motion.button
                 key={g.id}
-                initial={{ opacity: 0, y: 24 }}
+                initial={{ y: 24 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: i * 0.05, duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                 onClick={() => setLightbox(i)}

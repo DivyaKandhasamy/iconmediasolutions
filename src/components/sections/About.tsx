@@ -22,15 +22,15 @@ export function About() {
     <section id="about" className="section-pad">
       <div className="container-x grid items-center gap-14 lg:grid-cols-[0.95fr_1.05fr] lg:gap-20">
         {/* Collage */}
-        <FadeUp>
+        <div>
           <div ref={ref} className="relative mx-auto grid max-w-[560px] grid-cols-5 grid-rows-6 gap-3 sm:gap-4 lg:max-w-none">
             <div className="relative col-span-3 row-span-4 aspect-[4/5] overflow-hidden rounded-2xl bg-sandstone">
               <motion.img src={main} alt="Illuminated wedding mandapam by Icon Media Solutions" loading="lazy" style={{ y: yMain }} className="absolute inset-x-0 -top-[8%] h-[116%] w-full object-cover will-change-transform" />
             </div>
-            <div className="relative col-span-2 row-span-3 overflow-hidden rounded-2xl bg-sandstone">
+            <div className="relative col-span-2 row-span-3 aspect-[4/5] overflow-hidden rounded-2xl bg-sandstone">
               <motion.img src={small} alt="Corporate launch stage" loading="lazy" style={{ y: ySmall }} className="absolute inset-x-0 -top-[8%] h-[116%] w-full object-cover will-change-transform" />
             </div>
-            <div className="relative col-span-2 row-span-3 overflow-hidden rounded-2xl bg-sandstone">
+            <div className="relative col-span-2 row-span-3 aspect-[4/3] overflow-hidden rounded-2xl bg-sandstone">
               <img src={wide} alt="Decorated event aisle" loading="lazy" className="h-full w-full object-cover" />
             </div>
             <div className="col-span-3 row-span-2 flex items-center gap-4 rounded-2xl border-l-4 border-accent bg-sandstone p-5">
@@ -41,7 +41,7 @@ export function About() {
               </p>
             </div>
           </div>
-        </FadeUp>
+        </div>
 
         {/* Copy */}
         <div>
