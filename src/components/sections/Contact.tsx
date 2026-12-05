@@ -19,17 +19,17 @@ export function Contact() {
   }
   const toggle = (t: string) => set('types', values.types.includes(t) ? values.types.filter((x) => x !== t) : [...values.types, t])
 
+  const eventTimingAndLocation = [values.date && `for ${values.date}`, values.city && `in ${values.city}`]
+    .filter(Boolean)
+    .join(' ')
   const waMessage = [
-    '*New Event Inquiry — Icon Media Solutions*',
+    'Hello Icon Media Solutions,',
     '',
-    `*Name:* ${values.name}`,
-    `*Phone:* ${values.phone}`,
-    values.email ? `*Email:* ${values.email}` : null,
-    values.types.length > 0 ? `*Services:* ${values.types.join(', ')}` : null,
-    values.date ? `*Event Date:* ${values.date}` : null,
-    values.city ? `*City / Venue:* ${values.city}` : null,
-    values.brief ? `*Details:* ${values.brief}` : null,
-  ].filter((line): line is string => line !== null).join('\n')
+    `I'm ${values.name} (${values.phone}) and I'd like to enquire about ${values.types.join(', ')}${eventTimingAndLocation ? ` ${eventTimingAndLocation}` : ''}.`,
+    '',
+    'Brief about the event',
+    values.brief,
+  ].join('\n')
 
   const onSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault()

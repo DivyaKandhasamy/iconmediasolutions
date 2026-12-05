@@ -22,11 +22,11 @@ export const whatsappUrl = (message: string = WHATSAPP_DEFAULT_MESSAGE) =>
 export const COMPANY = {
   name: 'Icon Media Solutions',
   tagline: 'Ideas made visible. Experiences made real.',
-  address: ['No. 42, Studio Complex, Anna Nagar Main Road,', 'Salem, Tamil Nadu, India'],
+  address: ['Shop No. 12, 1st Floor, KPM Complex,', 'Dalmia Board, Vellakkalpatty, Salem, Tamil Nadu, India'],
   phoneDisplay: '+91 99408 08382',
   phoneHref: 'tel:+919940808382',
   email: 'eventsaticonmediasolutions@gmail.com',
-  hours: 'Mon – Sat, 9:30 AM – 7:30 PM IST',
+  hours: '24/7',
   year: new Date().getFullYear(),
 }
 
