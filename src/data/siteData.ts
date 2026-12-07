@@ -6,9 +6,9 @@ import aisleImage from '@/assets/hero-aisle.webp'
 import stageImage from '@/assets/hero-stage.webp'
 import corporateImage from '@/assets/work-corporate.webp'
 import exhibitionImage from '@/assets/work-exhibition.webp'
-import serviceImage3 from '@/assets/event-3.jpg'
-import serviceImage4 from '@/assets/event-4.jpg'
-import serviceImage5 from '@/assets/event-5.jpg'
+import serviceImage3 from '@/assets/event-3.webp'
+import serviceImage4 from '@/assets/event-4.webp'
+import serviceImage5 from '@/assets/event-5.webp'
 
 /* ───────────── Contact constants ───────────── */
 /** Country code + number, digits only. REPLACE with the real WhatsApp number. */
@@ -54,7 +54,7 @@ const HERO_WIDTHS = [1280, 1920, 2560, 3840]
 export const HERO_FRAMES = [
   { label: 'Wedding', alt: 'Illuminated wedding mandapam', source: { base: '/images/hero/wedding', widths: HERO_WIDTHS } },
   { label: 'Corporate', alt: 'Corporate launch stage with lighting', source: { base: '/images/hero/corporate', widths: HERO_WIDTHS } },
-  { label: 'Product Promotions', alt: 'Laptop product promotion display at an event', source: { src: '/images/hero/hero-3.jpg' } },
+  { label: 'Product Promotions', alt: 'Laptop product promotion display at an event', source: { src: '/images/hero/hero-3.webp' } },
 ]
 
 export const HERO_STAGES = HERO_FRAMES.map((f, i) => ({ number: `0${i + 1}`, label: f.label }))
@@ -114,8 +114,8 @@ export interface GalleryItem {
  *     (wedding-1.webp … tech-6.webp — any aspect ratio works), or
  *  2) edit the `images` / `titles` below, or add more entries.
  */
-const galleryFiles = import.meta.glob('@/assets/gallery/*.jpg', { eager: true, import: 'default' }) as Record<string, string>
-const file = (key: string) => galleryFiles[`/src/assets/gallery/${key}.jpg`] || galleryFiles[`/src/assets/gallery/${key}.webp`] || ''
+const galleryFiles = import.meta.glob('@/assets/gallery/*.webp', { eager: true, import: 'default' }) as Record<string, string>
+const file = (key: string) => galleryFiles[`/src/assets/gallery/${key}.webp`] || galleryFiles[`/src/assets/gallery/${key}.jpg`] || ''
 
 const GALLERY_SOURCES: Record<WorkCategory, { prefix: string; titles: string[] }> = {
   'Weddings & Mandapams': {
