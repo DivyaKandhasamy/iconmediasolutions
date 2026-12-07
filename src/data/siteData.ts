@@ -5,7 +5,6 @@
 import aisleImage from '@/assets/hero-aisle.webp'
 import stageImage from '@/assets/hero-stage.webp'
 import corporateImage from '@/assets/work-corporate.webp'
-import exhibitionImage from '@/assets/work-exhibition.webp'
 import serviceImage3 from '@/assets/event-3.webp'
 import serviceImage4 from '@/assets/event-4.webp'
 import serviceImage5 from '@/assets/event-5.webp'
@@ -43,7 +42,7 @@ export const IMAGES = {
   heroAisle: aisleImage,
   heroStage: stageImage,
   workCorporate: corporateImage,
-  workExhibition: exhibitionImage,
+  
 }
 
 /* ---------- Hero ----------
