@@ -24,7 +24,7 @@ export const COMPANY = {
   address: ['Shop No. 12, 1st Floor, KPM Complex,', 'Dalmia Board, Vellakkalpatty, Salem, Tamil Nadu, India'],
   phoneDisplay: '+91 99408 08382',
   phoneHref: 'tel:+919940808382',
-  email: 'iconmediasolutionsindia@gmail.com',
+  email: 'connect@iconmediasolutions.in',
   hours: '24/7',
   year: new Date().getFullYear(),
 }
